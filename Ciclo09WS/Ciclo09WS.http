@@ -1,0 +1,6 @@
+@Ciclo09WS_HostAddress = http://localhost:5007
+
+GET {{Ciclo09WS_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
