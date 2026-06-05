@@ -1,6 +1,6 @@
-﻿namespace Ciclo09WS.DBcontext
+﻿namespace Ciclo09WS.Data
 {
-    public class AppDbContext
+    public class appDBContext
     {
     }
 }
