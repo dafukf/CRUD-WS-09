@@ -24,7 +24,7 @@ namespace Ciclo09WS.Services
             return await _context.Agencias.FindAsync(codigo);
         }
 
-        // --- MÉTODOS PENDENTES (Para o compilador parar de reclamar) ---
+
         public async Task<Agencia> CriarAgencia(Agencia agencia)
         {
             _context.Agencias.Add(agencia);
